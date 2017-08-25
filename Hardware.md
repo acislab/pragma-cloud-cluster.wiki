@@ -8,6 +8,8 @@ The hardware for this cluster consists of (1) IBM 2U head node and (4) Dell blad
 | plcoud3  | Dell M610  | (2) X5650  | 48 GB  | (1) 500  | C5HMQN1 |
 | plcoud4  | Dell M610  | (2) X5650  | 48 GB  | (1) 500  | H5HMQN1 |
 
+pcloud-head disks are configured in a raid-10 array on the LSI controller with ~1.4 TB of space available.
+
 The switch gear for this cluster is:
 
 - 10g ports: Brocade ICX 7750
