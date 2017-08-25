@@ -12,6 +12,5 @@ pcloud-head disks are configured in a raid-10 array on the LSI controller with ~
 
 The switch gear for this cluster is:
 
-- 10g ports: Brocade ICX 7750
 - 1g ports: Force10 C150
-- ENT ports: Pica 3295
+- 1g and 10g ENT ports: Pica 3295
