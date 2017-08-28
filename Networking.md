@@ -12,6 +12,9 @@ All DNS entries are at acis.ufl.edu.
 
 ## Compute nodes
 
-
-ENT
-shut switchports 1 & 2 on bladecenter
+| Hardware | Device | MAC | VLAN | IP | DNS |
+| --- | --- | --- | --- | ---- | --- |
+| Broadcom | eth0 | | | | shut |
+| Broadcom | eth1 | | | | shut |
+| Broadcom | eth2 | | 1408, 1801-1808 | 10.13.42.[21-24] | pcloud[1-4] |
+| Broadcom | eth3 | | | | to be ENT |
