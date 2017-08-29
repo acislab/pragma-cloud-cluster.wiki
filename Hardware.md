@@ -12,5 +12,6 @@ pcloud-head disks are configured in a raid-10 array on the LSI controller with ~
 
 The switch gear for this cluster is:
 
-- 1g ports: Force10 C150
+- 1g ports public: Force10 C150
+- 1g ports private: Dell Switch
 - 1g and 10g ENT ports: Pica 3295
