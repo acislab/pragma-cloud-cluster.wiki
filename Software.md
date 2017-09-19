@@ -50,3 +50,10 @@ zfs list
 ### KVM roll
 
 Use insert-ethers to PXE boot VM containers.
+
+## PRAGMA boot install
+
+https://github.com/pragmagrid/pragma_boot
+
+Also cziso as referred to in the above page.
+
