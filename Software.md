@@ -17,6 +17,8 @@ Add the following rolls at install time:
   - zfs-linux
   - python
 
+Install for convenience `yum --enablerepo=base install screen`
+
 ### Networking
 
 After install, the KVM roll reconfigures the networking to be a physical device peth? with a bridge eth? attached which holds the IP configuration, a typical bridge VM setup. However, the regular devices are not correctly renamed to peth? at boot so networking fails.
