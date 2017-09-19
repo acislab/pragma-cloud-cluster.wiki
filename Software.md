@@ -31,3 +31,14 @@ SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="e4:1f:13:2e:18:c
 ### ZFS
 
 https://pcloud-head/roll-documentation/zfs-linux/0.6.4.1/adding-the-roll.html
+
+After following those instructions, make zpool and fs on head node:
+
+```
+zpool create -f storage mirror ata-WDC_WD5000BPKT-00PK4T0_WD-WX11AA2R2477 ata-WDC_WD5000BPKT-00PK4T0_WD-WX51A92P7624
+zpool add -f storage mirror ata-WDC_WD5000BPKT-75PK4T0_WD-WX81A23F9893 ata-WDC_WD5000BPKT-75PK4T0_WD-WX81A23R2662
+zpool add -f storage mirror ata-WDC_WD5000BPKT-75PK4T0_WD-WX81A23R3759 ata-WDC_WD5000BPKT-75PK4T0_WD-WXB1E92LUR62
+zpool status
+zfs create -o compression=on storage/kvm_temp_directory
+zfs list
+```
