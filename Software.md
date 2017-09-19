@@ -1,9 +1,30 @@
-Rocks install
+## Rocks install
 
 Local CDROM drive was used because swapping CDs over remote emulation didn't work well. The local CDROM needed to have DMA disabled at the boot prompt of the first disk with `build ide=nodma`.
 
-https://www.linuxquestions.org/questions/rock-65/after-booting-rocks-asks-for-next-cd-and-says-cd-not-found-501946/
+Ref: https://www.linuxquestions.org/questions/rock-65/after-booting-rocks-asks-for-next-cd-and-says-cd-not-found-501946/
 
-Boot off DVD drive, add rolls kernel os base kvm zfs-linux python
+Later, found the jumbo DVD image so CD swapping wasn't needed but still installed from local CDROM as it's a bit faster:
 
-udev peth rename
+ftp://ftp.rocksclusters.org/pub/rocks/rocks-6.2/linux/area51+base+bio+fingerprint+ganglia+hpc+htcondor+java+kernel+kvm+os+perfSONAR+perl+python+sge+web-server+zfs-linux-6.2.x86_64.disk1.iso
+
+Add the following rolls at install time:
+
+  - kernel
+  - os
+  - base
+  - kvm
+  - zfs-linux
+  - python
+
+### Networking
+
+After install, the KVM roll reconfigures the networking to be a physical device peth? with a bridge eth? attached which holds the IP configuration, a typical bridge VM setup. However, the regular devices are not correctly renamed to peth? at boot so networking fails.
+
+Edit `/etc/udev/rules.d/70-persistent-net.rules` to set the device named to peth? and reboot. Networking should now start up correctly eg:
+
+```
+# PCI device 0x14e4:0x1639 (bnx2)
+SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="e4:1f:13:2e:18:c4", ATTR{type}=="1", KERNEL=="eth*", NAME="peth0"
+```
+
