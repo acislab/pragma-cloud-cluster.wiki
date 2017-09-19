@@ -30,7 +30,7 @@ Edit `/etc/udev/rules.d/70-persistent-net.rules` to set the device named to peth
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="e4:1f:13:2e:18:c4", ATTR{type}=="1", KERNEL=="eth*", NAME="peth0"
 ```
 
-### ZFS
+### ZFS roll
 
 https://pcloud-head/roll-documentation/zfs-linux/0.6.4.1/adding-the-roll.html
 
@@ -46,3 +46,7 @@ zfs create -o compression=on storage/site_repository_dir
 zfs create -o compression=on storage/cziso_temp_directory
 zfs list
 ```
+
+### KVM roll
+
+Use insert-ethers to PXE boot VM containers.
