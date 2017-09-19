@@ -41,5 +41,6 @@ zpool add -f storage mirror ata-WDC_WD5000BPKT-75PK4T0_WD-WX81A23R3759 ata-WDC_W
 zpool status
 zfs create -o compression=on storage/site_temp_directory
 zfs create -o compression=on storage/site_repository_dir
+zfs create -o compression=on storage/cziso_temp_directory
 zfs list
 ```
