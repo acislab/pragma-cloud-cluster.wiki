@@ -39,6 +39,7 @@ To install roll, insert CD and run:
 mount /dev/cdrom /mnt/cdrom
 rocks add roll
 rocks enable roll zfs-linux
+cd /export/rocks/install; rocks create distro
 ```
 
 https://pcloud-head/roll-documentation/zfs-linux/0.6.4.1/adding-the-roll.html
