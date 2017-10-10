@@ -10,11 +10,12 @@ ftp://ftp.rocksclusters.org/pub/rocks/rocks-6.2/linux/area51+base+bio+fingerprin
 
 Add the following rolls at install time:
 
+  - ganglia
+  - area51
   - kernel
   - os
   - base
   - kvm
-  - zfs-linux
   - python
 
 Install for convenience `yum --enablerepo=base install screen`
@@ -31,6 +32,14 @@ SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="e4:1f:13:2e:18:c
 ```
 
 ### ZFS roll
+
+To install roll, insert CD and run:
+
+```
+mount /dev/cdrom /mnt/cdrom
+rocks add roll
+rocks enable roll zfs-linux
+```
 
 https://pcloud-head/roll-documentation/zfs-linux/0.6.4.1/adding-the-roll.html
 
