@@ -1,5 +1,25 @@
 ## Rocks install
 
+Wrote a USB drive with the kernel roll: http://www.rocksclusters.org/downloads/2017-12-01-download-rocks-7-0-manzanita.html
+
+Followed installation instructions normally: http://central-7-0-x86-64.rocksclusters.org/roll-documentation/base/7.0/install-frontend-7.html
+
+Add the following rolls at install time:
+
+  - ganglia
+  - area51
+  - kernel
+  - os
+  - base
+  - kvm
+  - python
+  - zfs-linux
+
+
+## Below is deprecated
+
+The following notes were made during the ROCKS 6.x installation which was never completed:
+
 Local CDROM drive was used because swapping CDs over remote emulation didn't work well. The local CDROM needed to have DMA disabled at the boot prompt of the first disk with `build ide=nodma`.
 
 Ref: https://www.linuxquestions.org/questions/rock-65/after-booting-rocks-asks-for-next-cd-and-says-cd-not-found-501946/
