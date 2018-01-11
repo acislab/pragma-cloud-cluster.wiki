@@ -15,6 +15,20 @@ Add the following rolls at install time:
   - python
   - zfs-linux
 
+### ZFS
+
+The ZFS roll no longer requires compilation so after installing all the ZFS tools are there. Make raid10-style zpool and fs on head node:
+
+```
+zpool create -f storage mirror ata-WDC_WD5000BPKT-00PK4T0_WD-WX11AA2R2477 ata-WDC_WD5000BPKT-00PK4T0_WD-WX51A92P7624
+zpool add -f storage mirror ata-WDC_WD5000BPKT-75PK4T0_WD-WX81A23F9893 ata-WDC_WD5000BPKT-75PK4T0_WD-WX81A23R2662
+zpool add -f storage mirror ata-WDC_WD5000BPKT-75PK4T0_WD-WX81A23R3759 ata-WDC_WD5000BPKT-75PK4T0_WD-WXB1E92LUR62
+zpool status
+zfs create -o compression=on storage/site_temp_directory
+zfs create -o compression=on storage/site_repository_dir
+zfs create -o compression=on storage/cziso_temp_directory
+zfs list
+```
 
 ## Below is deprecated
 
