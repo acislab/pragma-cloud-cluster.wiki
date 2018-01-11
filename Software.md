@@ -11,7 +11,6 @@ Add the following rolls at install time:
   - base
   - CentOS
   - core
-  - kernel
   - ganglia
   - kernel
   - kvm
