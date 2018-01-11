@@ -6,13 +6,17 @@ Followed installation instructions normally: http://central-7-0-x86-64.rocksclus
 
 Add the following rolls at install time:
 
-  - ganglia
+
   - area51
-  - kernel
-  - os
   - base
+  - CentOS
+  - core
+  - kernel
+  - ganglia
+  - kernel
   - kvm
   - python
+  - Updates-CentOS-7.4.1708
   - zfs-linux
 
 ### Fix HTTPD not starting
