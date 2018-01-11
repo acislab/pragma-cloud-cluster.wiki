@@ -17,7 +17,7 @@ Add the following rolls at install time:
 
 ### ZFS
 
-The ZFS roll no longer requires compilation so after installing all the ZFS tools are there. Make raid10-style zpool and fs on head node:
+The ZFS roll no longer requires compilation so after installing all the ZFS tools are there. Make raid10-style zpool and fs for pragma boot directories on head node:
 
 ```
 zpool create -f storage mirror ata-WDC_WD5000BPKT-00PK4T0_WD-WX11AA2R2477 ata-WDC_WD5000BPKT-00PK4T0_WD-WX51A92P7624
@@ -29,6 +29,22 @@ zfs create -o compression=on storage/site_repository_dir
 zfs create -o compression=on storage/cziso_temp_directory
 zfs list
 ```
+
+If reinstalling these will already exist if you exported the zpool before wiping the install.
+
+
+### KVM roll
+
+Use insert-ethers to PXE boot VM containers.
+
+Main instructions are here: http://central-7-0-x86-64.rocksclusters.org/roll-documentation/base/7.0/install-compute-nodes.html
+
+## PRAGMA boot install
+
+https://github.com/pragmagrid/pragma_boot
+
+Also cziso as referred to in the above page.
+
 
 ## Below is deprecated
 
