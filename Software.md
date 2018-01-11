@@ -26,8 +26,9 @@ A needed directory under /run does not exist. It looks like this may be fixed in
 
 ```
 mkdir /run/httpd
-chown root:httpd /run/httpd
+chown root:apache /run/httpd
 chmod 0710 /run/httpd
+service httpd start
 ```
 
 Ref:
