@@ -15,6 +15,27 @@ Add the following rolls at install time:
   - python
   - zfs-linux
 
+### Fix HTTPD not starting
+
+Apache won't start with:
+
+```
+```
+
+A needed directory under /run does not exist. It looks like this may be fixed in an update but not sure about updating ROCKS from mainline CENTOS. Just created the directory:
+
+```
+mkdir /run/httpd
+chown root:httpd /run/httpd
+chmod 0710 /run/httpd
+```
+
+Ref:
+
+https://bugzilla.redhat.com/show_bug.cgi?id=1215667
+
+https://ma.ttias.be/apache-2-4-ah01762-ah01760-failed-to-initialize-shm-shared-memory-segment/
+
 ### ZFS
 
 The ZFS roll no longer requires compilation so after installing all the ZFS tools are there. Make raid10-style zpool and fs for pragma boot directories on head node:
@@ -45,6 +66,9 @@ https://github.com/pragmagrid/pragma_boot
 
 Also cziso as referred to in the above page.
 
+
+
+--------
 
 ## Below is deprecated
 
